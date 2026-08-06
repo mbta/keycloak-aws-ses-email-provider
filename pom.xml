@@ -2,13 +2,13 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>cz.integsoft.keycloak</groupId>
   <artifactId>mbta-keycloak-aws-ses-email-provider</artifactId>
-  <version>1.4.0</version>
+  <version>1.4.1</version>
   <name>MBTA Keycloak AWS email provider</name>
   <description>Keycloak SSO provider for sending emails via AWS SES</description>
   
 	<properties>
         <java.version>17</java.version>
-		<keycloak.version>26.5.7</keycloak.version>
+		<keycloak.version>26.6.4</keycloak.version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <aws.version>2.42.34</aws.version>
@@ -16,8 +16,8 @@
         <maven-shade.version>3.2.4</maven-shade.version>
         <maven-surefire.version>2.22.2</maven-surefire.version>
         <mockito.version>2.25.1</mockito.version>
-        <maven.compiler.source>${java.version}</maven.compiler.source>
-        <maven.compiler.target>${java.version}</maven.compiler.target>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
 	</properties>
   
   <dependencies>
@@ -87,16 +87,16 @@
 		</resources>
 		<finalName>${project.artifactId}-${project.version}</finalName>
 		<plugins>
-        	<!-- plugin>
+        	<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-compiler-plugin</artifactId>
 				<version>3.1</version>
 				<configuration>
 					<encoding>UTF-8</encoding>
-					<source>1.8</source>
-					<target>1.8</target>
+					<source>${maven.compiler.source}</source>
+					<target>${maven.compiler.target}</target>
 				</configuration>
-			</plugin-->
+			</plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-shade-plugin</artifactId>
