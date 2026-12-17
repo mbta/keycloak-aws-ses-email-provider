@@ -1,4 +1,4 @@
-package cz.integsoft.keycloak.provider.email.aws;
+package org.mbta.keycloak.provider.email.aws;
 
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
