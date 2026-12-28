@@ -1,4 +1,4 @@
-package cz.integsoft.keycloak.provider.email.aws;
+package com.mbta.keycloak.provider.email.aws;
 
 import java.nio.charset.StandardCharsets;
 import java.util.Collections;
@@ -23,7 +23,6 @@ import software.amazon.awssdk.services.ses.model.SendEmailRequest;
  * Provider for sending emails via AWS SES.
  *
  * @author Niko Köbler, https://www.n-k.de, @dasniko
- * @author Integsoft
  */
 public class AwsSesEmailSenderProvider implements EmailSenderProvider {
 

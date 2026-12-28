@@ -1,4 +1,4 @@
-package cz.integsoft.keycloak.provider.email.aws;
+package com.mbta.keycloak.provider.email.aws;
 
 import java.util.HashMap;
 import java.util.Map;
